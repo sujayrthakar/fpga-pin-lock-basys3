@@ -2,6 +2,17 @@
 
 A 3-digit PIN lock written in Verilog for the Basys 3 board (Artix-7 XC7A35T).
 
+## Hardware output
+Photos of the original build (not of the rebuilt files), showing the display bug.
+
+Correct PIN (intended: PASS)
+
+![Correct PIN](board-correct.png)
+
+Wrong PIN (intended: FAIL)
+
+![Wrong PIN](board-wrong.png)
+
 ## Features
 - PIN entry on slide switches SW[11:0], 4 bits per digit
 - BTNC submits, BTNR resets
